@@ -1,5 +1,3 @@
----
-
 <div align="center">
 
 ### 🌱 Smart Plant Watering System
